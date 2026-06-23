@@ -1,0 +1,48 @@
+*{
+    padding-left: 3%;
+    padding-right: 3%;
+    box-sizing: border-box; 
+}
+.main-title{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.p-pequeno{
+    font-size: 10px;
+    margin-top: 10px;
+}
+.p-noticias{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif ;
+}
+.diplomacy{
+     display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.diplomacy img{
+    width: 350px;
+     height: 400px;
+     margin-top: 5px;
+      image-rendering: -webkit-optimize-contrast;
+}
+.carousel-item img{
+    width: 00px;
+    height: 470px;
+    margin-top: 20px;
+    border-radius: 20px;
+     image-rendering: -webkit-optimize-contrast;
+}
+.carousel-item img{
+    width: 800px;
+    height: 500px;
+    margin-top: 20px;
+    border-radius: 20px;
+      image-rendering: -webkit-optimize-contrast;
+}
+.carousel-control-prev{
+    color: black;
+}
+.carousel-control-next{
+    color: black;
+}
